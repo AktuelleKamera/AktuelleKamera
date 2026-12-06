@@ -1,4 +1,6 @@
-## Hi there 👋
+#### Experience the amazing everyday
+
+<img width="1366" height="768" alt="18c69704156ba72a294fcb0064f68db4" src="https://github.com/user-attachments/assets/6e0ccc30-d501-4308-8496-d242e1ddb116" />
 
 <!--
 **AktuelleKamera/AktuelleKamera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
